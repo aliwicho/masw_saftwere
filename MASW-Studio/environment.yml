@@ -1,0 +1,19 @@
+name: masw-env
+channels:
+  - conda-forge
+  - defaults
+dependencies:
+  - python=3.12
+  - numpy
+  - scipy
+  - pandas
+  - matplotlib
+  - pyqt=6
+  - obspy
+  - ipywidgets
+  - ipython
+  - jupyterlab
+  - pip
+  - chardet
+  - pip:
+      - MASWavesPy==1.0.1

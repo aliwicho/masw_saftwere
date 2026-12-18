@@ -1,0 +1,13 @@
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+.venv/
+*.log
+.vscode/
+*.maswproj
+*.sg2
+*.seg2
+*.segy
+*.segy.gz
+field_data/
+outputs/
